@@ -8,8 +8,4 @@ Just enjoy it!!
 
 ###About static links  
 
-Edit the `Makefile`. You can also use dynamic link library by replacing  
-`CXXPARAM=$(CSTATLIB) $(CSTATSTD) $(CXXFLAGS)`  
-with  
-`CXXPARAM=$(CXXFLAGS)`  
-to make the execution file smaller. But you may confirm that your system can link them correctly.  
+Edit the `Makefile`. You can also use dynamic link library by replacing `CXXPARAM=$(CSTATLIB) $(CSTATSTD) $(CXXFLAGS)` with `CXXPARAM=$(CXXFLAGS)` to make the execution file smaller. But you may confirm that your system can link them correctly.  
