@@ -3,7 +3,10 @@
 Check configurations in `Go.cpp`  
 
 You can modify it into a double constant as you like  
-`const double TIME_UP_LIMIT_SYSTEM = 3;`  
+
+```cpp
+const double TIME_UP_LIMIT_SYSTEM = 3;  
+```
 
 
 ###Board size  
