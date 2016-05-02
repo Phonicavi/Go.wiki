@@ -40,4 +40,4 @@ and download the dll files we provided in `Go/badukGo-0.1.5/`.
 
 > You may choose to use one or neither of them depending on your system.  
 
-We have already upload the two dll files we used **[May 2, 2016]**. Please make sure that the executable file is at the same directory with these two dll files.  
+We have already upload the two dll files we used *May 2, 2016*. Please make sure that the executable file is at the same directory with these two dll files.  
